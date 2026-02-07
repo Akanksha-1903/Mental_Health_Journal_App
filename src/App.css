@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+  font-family: sans-serif;
+  padding: 20px;
+  background: #f0f4ff;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+textarea, select, input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+body.dark {
+  background-color: #1e1e2f;
+  color: white;
+}
+
+body.dark .card {
+  background: #2a2a3f;
+  color: white;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark label1,
+body.dark input,
+body.dark select,
+body.dark button {
+  color: white;
+}
+
+/* Optional: change toggle background too */
+body.dark .card input[type="checkbox"] {
+  accent-color: white;
+}
+
+body.dark .heading {
+  color: black;
+}
